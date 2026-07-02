@@ -1,8 +1,44 @@
-echo "# survey" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/sorna14-hub/survey.git
-git push -u origin main
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <p>
+        <h1 >SURVEY FORM</h1> 
+    </p>
+    <p>Let us know how we can improve freeCodeCamp</p>
+    <form action="">
+        Name : <input type="text" placeholder="Enter your name"> <br><br>
+        Email : <input type="email" placeholder="Enter your Email"> <br><br>
+        Age : <input type="number" placeholder="Age"> <br><br>
+        Which option best describes your current role? <select name="" id="">
+            <option value="role">Student</option>
+            <option value="role">Teacher</option>
+            <option value="role">Doctor</option>
+            <option value="role">Engineer</option>
+        </select><br><br>
+        How likely is that you would recommend freeCodeCamp to a friend? <br>
+        <input type="radio" name="terms" value="definitely">Definitely <br>
+        <input type="radio" name="terms" value="maybe">Maybe <br>
+        <input type="radio" name="terms" value="not sure">Not Sure <br><br>
+        What do you like most in FCC: <select>
+            <option value="a">Select an option</option>
+            <option value="a">A</option>
+            <option value="a">B</option>
+            <option value="a">C</option>
+            <option value="a">D</option>
+            <option value="a">E</option> <br><br>
+        </select><br><br>
+        Things that should be improved in the future(Check all that apply): <br>
+        <input type="checkbox">Front-end Projects <br>
+        <input type="checkbox">Back-end Projects <br>
+        <input type="checkbox">Data validation <br>
+        <input type="submit" name="" id="">
+        
+    </form>
+    
+</body>
+</html>
